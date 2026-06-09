@@ -1,0 +1,10 @@
+**/node_modules
+**/bin
+**/obj
+**/dist
+**/.angular
+**/.git
+**/.vs
+**/.vscode
+**/*.user
+

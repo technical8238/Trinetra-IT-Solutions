@@ -1,0 +1,67 @@
+erDiagram
+  USERS ||--o{ USER_ROLES : has
+  ROLES ||--o{ USER_ROLES : has
+  ROLES ||--o{ ROLE_PERMISSIONS : grants
+  PERMISSIONS ||--o{ ROLE_PERMISSIONS : assigned
+  USERS ||--o{ REFRESH_TOKENS : owns
+  USERS ||--o{ AUDIT_LOGS : creates
+
+  CATEGORIES ||--o{ BLOGS : categorizes
+  BLOGS ||--o{ BLOG_TAGS : has
+  TAGS ||--o{ BLOG_TAGS : used
+
+  LEADS ||--o{ LEAD_SCORES : scored
+  LEADS ||--o{ DOWNLOADS : downloads
+  LEADS ||--o{ APPOINTMENTS : books
+  LEADS ||--o{ EVENT_REGISTRATIONS : registers
+  LEADS ||--o{ WEBINAR_REGISTRATIONS : registers
+  LEADS ||--o{ CRM_SYNC_LOGS : syncs
+
+  EVENTS ||--o{ EVENT_REGISTRATIONS : has
+  WEBINARS ||--o{ WEBINAR_REGISTRATIONS : has
+  RESOURCES ||--o{ DOWNLOADS : tracked
+  WHITEPAPERS ||--o{ DOWNLOADS : tracked
+
+  CHAT_SESSIONS ||--o{ CHAT_MESSAGES : contains
+  LEADS ||--o{ CHAT_SESSIONS : starts
+
+  CLIENTS ||--o{ PROJECTS : owns
+  CLIENTS ||--o{ INVOICES : billed
+  CLIENTS ||--o{ SUPPORT_TICKETS : opens
+  PROJECTS ||--o{ PROJECT_DOCUMENTS : shares
+  PROJECTS ||--o{ SUPPORT_TICKETS : relates
+
+  USERS {
+    uniqueidentifier Id PK
+    nvarchar Email
+    nvarchar PasswordHash
+    bit IsActive
+  }
+  ROLES {
+    uniqueidentifier Id PK
+    nvarchar Name
+  }
+  PERMISSIONS {
+    uniqueidentifier Id PK
+    nvarchar Code
+  }
+  SERVICES {
+    uniqueidentifier Id PK
+    nvarchar Title
+    nvarchar Slug
+  }
+  BLOGS {
+    uniqueidentifier Id PK
+    nvarchar Title
+    nvarchar Slug
+  }
+  LEADS {
+    uniqueidentifier Id PK
+    nvarchar Email
+    nvarchar LeadTemperature
+  }
+  CLIENTS {
+    uniqueidentifier Id PK
+    nvarchar CompanyName
+  }
+

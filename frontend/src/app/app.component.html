@@ -1,0 +1,100 @@
+<header class="site-header" *ngIf="dictionary() as dict">
+  <div class="brand-area">
+    <a class="brand" [routerLink]="homeLink()" aria-label="TRINETRA IT SOLUTIONS home">
+      <img src="/assets/images/trinetra-logo.svg" alt="TRINETRA IT SOLUTIONS logo" class="brand-logo" />
+      <span>
+        <strong>TRINETRA</strong>
+        <small>IT SOLUTIONS</small>
+      </span>
+    </a>
+    <button
+      type="button"
+      class="nav-toggle"
+      aria-label="Toggle navigation"
+      [attr.aria-expanded]="isMenuOpen()"
+      (click)="toggleMenu()"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <nav class="primary-nav" [class.open]="isMenuOpen()" aria-label="Primary navigation">
+    <a [routerLink]="homeLink()" fragment="services" (click)="closeMenu()">{{ dict['services'] }}</a>
+    <a [routerLink]="homeLink()" fragment="industries" (click)="closeMenu()">Industries</a>
+    <a [routerLink]="homeLink()" fragment="portfolio" (click)="closeMenu()">Portfolio</a>
+    <a [routerLink]="homeLink()" fragment="testimonials" (click)="closeMenu()">Testimonials</a>
+    <a [routerLink]="homeLink()" fragment="team" (click)="closeMenu()">Team</a>
+    <a [routerLink]="contactLink()" (click)="closeMenu()">{{ dict['contact'] }}</a>
+    <a [routerLink]="portalLink()" class="portal-link" (click)="closeMenu()">{{ dict['portal'] }}</a>
+  </nav>
+
+  <div class="header-actions">
+    <button type="button" class="theme-toggle" (click)="toggleTheme()" [attr.aria-label]="theme() === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'">
+      <span *ngIf="theme() === 'dark'">☀️</span>
+      <span *ngIf="theme() === 'light'">🌙</span>
+      <span class="theme-label">{{ theme() === 'dark' ? 'Light' : 'Dark' }}</span>
+    </button>
+    <select [value]="locale()" (change)="setLocale($any($event.target).value)" aria-label="Language">
+      <option value="en">EN</option>
+      <option value="gu">GU</option>
+      <option value="hi">HI</option>
+    </select>
+    <a class="consult-button" [routerLink]="contactLink()">{{ dict['consult'] }}</a>
+  </div>
+</header>
+
+<main>
+  <router-outlet />
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a [routerLink]="homeLink()" class="brand-footer">
+        <img src="/assets/images/trinetra-logo.svg" alt="TRINETRA IT SOLUTIONS logo" />
+        <span>TRINETRA IT SOLUTIONS</span>
+      </a>
+      <p>Scalable enterprise software, AI solutions, and cloud platforms for growth-focused organizations.</p>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3>Quick Links</h3>
+        <a [routerLink]="homeLink()" fragment="services">Services</a>
+        <a [routerLink]="homeLink()" fragment="portfolio">Portfolio</a>
+        <a [routerLink]="homeLink()" fragment="testimonials">Testimonials</a>
+        <a [routerLink]="homeLink()" fragment="team">Team</a>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <a href="#services">Software Development</a>
+        <a href="#services">AI Solutions</a>
+        <a href="#services">Cloud Platforms</a>
+        <a href="#services">Digital Transformation</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="tel:+918849701206">+91 8849701206</a>
+        <a href="mailto:technical8238&#64;gmail.com">technical8238&#64;gmail.com</a>
+        <a href="https://www.trinetrasolutions.com">trinetrasolutions.com</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 TRINETRA IT SOLUTIONS. All rights reserved.</p>
+    <div class="social-links">
+      <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      <a href="#" aria-label="Twitter">Twitter</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918849701206" target="_blank" rel="noopener" aria-label="WhatsApp TRINETRA IT SOLUTIONS">
+  <span>WA</span>
+</a>
+
+<tri-chat-widget />
+

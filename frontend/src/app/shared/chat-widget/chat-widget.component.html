@@ -1,0 +1,22 @@
+<button class="chat-toggle" type="button" (click)="toggle()" aria-label="Open AI chat">
+  AI
+</button>
+
+<section class="chat-panel" *ngIf="isOpen()" aria-label="AI chat assistant">
+  <header>
+    <strong>AI Assistant</strong>
+    <button type="button" (click)="toggle()" aria-label="Close chat">x</button>
+  </header>
+
+  <div class="messages">
+    <p *ngFor="let message of messages()" [class.visitor]="message.sender === 'visitor'">
+      {{ message.text }}
+    </p>
+  </div>
+
+  <form (ngSubmit)="send()">
+    <input name="message" [ngModel]="draft()" (ngModelChange)="draft.set($event)" placeholder="Ask about services" />
+    <button type="submit">Send</button>
+  </form>
+</section>
+

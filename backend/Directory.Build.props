@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RestoreNoWarn>$(RestoreNoWarn);NU1510;NU1903</RestoreNoWarn>
+    <NoWarn>$(NoWarn);NU1510;NU1903</NoWarn>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+</Project>
+

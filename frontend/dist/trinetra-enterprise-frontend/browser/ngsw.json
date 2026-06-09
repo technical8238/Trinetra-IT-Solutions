@@ -1,0 +1,84 @@
+{
+  "configVersion": 1,
+  "timestamp": 1780943993873,
+  "index": "/index.csr.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/favicon.svg",
+        "/main-LJVZCYQL.js",
+        "/manifest.webmanifest",
+        "/polyfills-SCHOHYNV.js",
+        "/styles-LJ526LWE.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/assets/icons/icon-192.svg",
+        "/assets/icons/icon-512.svg",
+        "/assets/images/enterprise-command-center.svg",
+        "/assets/images/trinetra-logo.svg"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "api",
+      "patterns": [
+        "\\/api\\/v1\\/.*"
+      ],
+      "strategy": "freshness",
+      "maxSize": 100,
+      "maxAge": 3600000,
+      "timeoutMs": 5000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/assets/icons/icon-192.svg": "1a093435c42317d6dc53f43fb8f0423f9d7f7f78",
+    "/assets/icons/icon-512.svg": "70675251ae34b67c6ea6f003455466d42351665e",
+    "/assets/images/enterprise-command-center.svg": "b5924ccf9f23a52e14e46bd0c633fb4567775f9d",
+    "/assets/images/trinetra-logo.svg": "0ad38a61e76ee8a27ac1a44ea406bc5c953857c2",
+    "/favicon.svg": "f61613a4a922663a12dd478d2b050c72705011c6",
+    "/main-LJVZCYQL.js": "7bf5540f43e671abe1bed89226beeea28f46a971",
+    "/manifest.webmanifest": "60bef3aa7343d6dd30cbe6bf7f3ccbb97f28d7cb",
+    "/polyfills-SCHOHYNV.js": "d45c76c5960bab3ace7fd6d211b9579456241f8a",
+    "/styles-LJ526LWE.css": "c597bd8fc9a34fbae40c0dbcc544214f9c4ecc10"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

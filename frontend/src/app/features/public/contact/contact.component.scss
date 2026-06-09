@@ -1,0 +1,112 @@
+.contact-hero {
+  padding: clamp(4rem, 8vw, 7rem) clamp(1rem, 5vw, 5rem);
+  color: white;
+  background: linear-gradient(135deg, var(--midnight), var(--navy));
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    letter-spacing: 0;
+  }
+
+  p {
+    max-width: 40rem;
+    color: rgba(255, 255, 255, 0.78);
+  }
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 24rem;
+  gap: 1.5rem;
+  padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 5vw, 5rem);
+}
+
+form,
+aside {
+  padding: 1.25rem;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  box-shadow: 0 1rem 3rem rgba(6, 26, 53, 0.08);
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+label {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  color: var(--midnight);
+  font-weight: 700;
+}
+
+input,
+textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.4rem;
+  padding: 0.85rem;
+  font: inherit;
+}
+
+button {
+  min-height: 3rem;
+  padding: 0 1.2rem;
+  color: var(--midnight);
+  background: var(--gold);
+  border: 0;
+  border-radius: 0.4rem;
+  font-weight: 800;
+}
+
+dl {
+  display: grid;
+  gap: 1rem;
+}
+
+dt {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+dd {
+  margin: 0.2rem 0 0;
+  color: var(--midnight);
+  font-weight: 800;
+}
+
+.map {
+  display: grid;
+  min-height: 12rem;
+  place-items: center;
+  margin-top: 1.5rem;
+  color: white;
+  background: var(--midnight);
+  border-radius: 0.45rem;
+  font-weight: 800;
+}
+
+.success {
+  color: #047857;
+  font-weight: 700;
+}
+
+@media (max-width: 860px) {
+  .contact-layout,
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -1,0 +1,58 @@
+<section class="contact-hero">
+  <div>
+    <p class="eyebrow">Contact</p>
+    <h1>Request Consultation</h1>
+    <p>Tell us what you want to build, modernize, automate, or scale.</p>
+  </div>
+</section>
+
+<section class="contact-layout">
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <div class="field-row">
+      <label>
+        Name
+        <input formControlName="name" autocomplete="name" />
+      </label>
+      <label>
+        Email
+        <input formControlName="email" autocomplete="email" />
+      </label>
+    </div>
+    <div class="field-row">
+      <label>
+        Phone
+        <input formControlName="phone" autocomplete="tel" />
+      </label>
+      <label>
+        Company
+        <input formControlName="company" autocomplete="organization" />
+      </label>
+    </div>
+    <label>
+      Message
+      <textarea formControlName="message" rows="6"></textarea>
+    </label>
+    <button type="submit">Submit Request</button>
+    <p class="success" *ngIf="submitted()">Your request has been received.</p>
+  </form>
+
+  <aside>
+    <h2>TRINETRA IT SOLUTIONS</h2>
+    <dl>
+      <div>
+        <dt>Phone</dt>
+        <dd>+91 8849701206</dd>
+      </div>
+      <div>
+        <dt>Email</dt>
+        <dd>technical8238&#64;gmail.com</dd>
+      </div>
+      <div>
+        <dt>Location</dt>
+        <dd>Vadodara, Gujarat, India</dd>
+      </div>
+    </dl>
+    <div class="map">Google Maps Integration</div>
+  </aside>
+</section>
+

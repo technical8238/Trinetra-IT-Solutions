@@ -1,0 +1,31 @@
+<section class="admin-shell">
+  <header>
+    <div>
+      <p class="eyebrow">Admin</p>
+      <h1>Analytics Dashboard</h1>
+    </div>
+    <button type="button">Export Report</button>
+  </header>
+
+  <div class="metrics">
+    <article *ngFor="let metric of metrics()">
+      <span>{{ metric.label }}</span>
+      <strong>{{ metric.value }}</strong>
+      <small>{{ metric.delta }}</small>
+    </article>
+  </div>
+
+  <section class="ops">
+    <div>
+      <h2>Platform Operations</h2>
+      <p>Lead scoring, CMS, CRM, booking, resources, events, webinars, and client portal activity.</p>
+    </div>
+    <div class="bars">
+      <label *ngFor="let stream of workstreams()">
+        <span>{{ stream.label }}</span>
+        <meter min="0" max="100" [value]="stream.value"></meter>
+      </label>
+    </div>
+  </section>
+</section>
+

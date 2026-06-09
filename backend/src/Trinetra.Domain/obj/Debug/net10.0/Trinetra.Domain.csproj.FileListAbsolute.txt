@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\bin\Debug\net10.0\Trinetra.Domain.deps.json
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\bin\Debug\net10.0\Trinetra.Domain.dll
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\bin\Debug\net10.0\Trinetra.Domain.pdb
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\obj\Debug\net10.0\Trinetra.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\obj\Debug\net10.0\Trinetra.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\obj\Debug\net10.0\Trinetra.Domain.AssemblyInfo.cs
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\obj\Debug\net10.0\Trinetra.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\obj\Debug\net10.0\Trinetra.Domain.dll
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\obj\Debug\net10.0\refint\Trinetra.Domain.dll
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\obj\Debug\net10.0\Trinetra.Domain.pdb
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Domain\obj\Debug\net10.0\ref\Trinetra.Domain.dll

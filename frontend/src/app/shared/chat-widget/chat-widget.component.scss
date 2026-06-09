@@ -1,0 +1,92 @@
+.chat-toggle {
+  position: fixed;
+  right: 1.2rem;
+  bottom: 5rem;
+  z-index: 30;
+  display: grid;
+  width: 3.2rem;
+  height: 3.2rem;
+  place-items: center;
+  color: var(--midnight);
+  background: var(--gold);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: 0 1rem 2rem rgba(17, 24, 39, 0.18);
+  font-weight: 800;
+}
+
+.chat-panel {
+  position: fixed;
+  right: 1.2rem;
+  bottom: 8.7rem;
+  z-index: 30;
+  width: min(24rem, calc(100vw - 2rem));
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(6, 26, 53, 0.12);
+  border-radius: 0.5rem;
+  box-shadow: 0 1.5rem 5rem rgba(6, 26, 53, 0.22);
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.85rem 1rem;
+    color: white;
+    background: var(--midnight);
+  }
+
+  header button {
+    width: 2rem;
+    height: 2rem;
+    color: white;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    border-radius: 0.35rem;
+  }
+}
+
+.messages {
+  display: grid;
+  gap: 0.75rem;
+  max-height: 18rem;
+  overflow: auto;
+  padding: 1rem;
+
+  p {
+    margin: 0;
+    padding: 0.75rem;
+    background: #eef2f7;
+    border-radius: 0.45rem;
+  }
+
+  .visitor {
+    color: white;
+    background: var(--navy);
+  }
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-top: 1px solid #e5e7eb;
+
+  input {
+    min-width: 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.35rem;
+    padding: 0.75rem;
+  }
+
+  button {
+    color: var(--midnight);
+    background: var(--gold);
+    border: 0;
+    border-radius: 0.35rem;
+    padding: 0 1rem;
+    font-weight: 700;
+  }
+}
+

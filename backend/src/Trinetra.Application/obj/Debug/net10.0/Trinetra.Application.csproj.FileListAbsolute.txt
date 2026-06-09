@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\bin\Debug\net10.0\Trinetra.Application.deps.json
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\bin\Debug\net10.0\Trinetra.Application.dll
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\bin\Debug\net10.0\Trinetra.Application.pdb
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\bin\Debug\net10.0\Trinetra.Domain.dll
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\bin\Debug\net10.0\Trinetra.Domain.pdb
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\Trinetra.Application.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\Trinetra.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\Trinetra.Application.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\Trinetra.Application.AssemblyInfo.cs
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\Trinetra.Application.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\Trinetra.BF32EC0A.Up2Date
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\Trinetra.Application.dll
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\refint\Trinetra.Application.dll
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\Trinetra.Application.pdb
+C:\Users\user\Desktop\trinetra-enterprise-platform\trinetra-enterprise-platform\backend\src\Trinetra.Application\obj\Debug\net10.0\ref\Trinetra.Application.dll

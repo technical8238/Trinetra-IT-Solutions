@@ -1,0 +1,35 @@
+<section class="portal">
+  <header>
+    <p class="eyebrow">Client Portal</p>
+    <h1>Project Dashboard</h1>
+  </header>
+
+  <section class="project-panel">
+    <div>
+      <h2>{{ project().name }}</h2>
+      <p>{{ project().status }}</p>
+    </div>
+    <strong>{{ project().progress }}%</strong>
+  </section>
+
+  <section class="portal-grid">
+    <article>
+      <h3>Next Milestone</h3>
+      <p>{{ project().nextMilestone }}</p>
+    </article>
+    <article>
+      <h3>Documents</h3>
+      <p>Requirements, proposals, invoices, and delivery assets.</p>
+    </article>
+    <article>
+      <h3>Support Tickets</h3>
+      <ul>
+        <li *ngFor="let ticket of tickets()">
+          <span>{{ ticket.subject }}</span>
+          <small>{{ ticket.status }}</small>
+        </li>
+      </ul>
+    </article>
+  </section>
+</section>
+
